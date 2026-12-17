@@ -1,3 +1,3 @@
-# FELROON Teste
+# NERDI Teste
 
-Instaladores de teste do FELROON Teste.
+Instaladores de teste do NERDI Teste.
